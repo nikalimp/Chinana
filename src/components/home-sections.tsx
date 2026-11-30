@@ -5,7 +5,10 @@ import { home } from "@/content/home";
 import { Container, Section, SectionHead } from "@/components/container";
 import { Button } from "@/components/ui/button";
 import { PostList } from "@/components/post-card";
-import { getPosts } from "@/lib/posts";
+import { HomeNewsFeed } from "@/components/home-news-feed";
+import { formatDate, getPosts } from "@/lib/posts";
+import { getNews, topicLabel } from "@/lib/news";
+import { universities } from "@/content/universities";
 
 // Секции главной v0.6: цели, мифы, путь к HSK. Без фото — иероглифы и иконки.
 
@@ -100,6 +103,33 @@ export function HskPath() {
         <p className="mt-4 text-sm text-muted-foreground">
           {home.hskNote} <Link href="/wiki/language-courses/" className="text-brand underline underline-offset-2">Открыть статью →</Link>
         </p>
+      </Container>
+    </Section>
+  );
+}
+
+// Новости вузов на главной — сразу после первого экрана: 3 свежие, кнопка «Показать ещё» открывает по 5.
+const uniName = (slug: string) => universities.find((u) => u.slug === slug)?.nameRu ?? slug;
+
+export function HomeNews() {
+  const news = getNews();
+  if (!news.length) return null;
+  const items = news.map((n) => ({
+    slug: n.slug,
+    title: n.title,
+    description: n.description,
+    date: n.date,
+    dateLabel: formatDate(n.date),
+    topicLabel: topicLabel[n.topic],
+    uniNames: n.universities.map(uniName).join(", "),
+  }));
+  return (
+    <Section id="news">
+      <Container>
+        <SectionHead title={home.newsHead.title} accent={home.newsHead.accent} text={home.newsHead.text} />
+        <div className="w-cols-8">
+          <HomeNewsFeed items={items} />
+        </div>
       </Container>
     </Section>
   );
