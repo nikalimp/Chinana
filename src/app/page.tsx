@@ -8,7 +8,7 @@ import { ProgramCard, StepCard } from "@/components/cards";
 import { FaqList } from "@/components/faq";
 import { CtaFinal } from "@/components/cta";
 import { UniMap } from "@/components/uni-map";
-import { Goals, HomeBlog, HskPath, Myths, WhyChinese } from "@/components/home-sections";
+import { Goals, HomeBlog, HomeNews, HskPath, Myths, WhyChinese } from "@/components/home-sections";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema, graph } from "@/lib/schema";
 
@@ -52,6 +52,8 @@ export default function Home() {
           </div>
         </Container>
       </section>
+
+      <HomeNews />
 
       <Section id="programs">
         <Container>
