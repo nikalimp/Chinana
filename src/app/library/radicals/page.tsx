@@ -37,7 +37,7 @@ function RadicalCard({ r }: { r: Radical }) {
           </span>
         )}
       </span>
-      <span className="mt-2 font-mono text-[13px] text-brand">{r.py}</span>
+      <span className="mt-2 text-[14px] text-brand">{r.py}</span>
       <b className="mt-0.5 text-[15px] font-semibold leading-snug">{r.ru}</b>
       {r.ex.length > 0 && (
         <span className="mt-auto pt-2 text-[13px] text-muted-foreground">

@@ -115,6 +115,9 @@
 /* Карточки без зазоров: у карточки левая и верхняя граница, у контейнера — правая и нижняя */
 .cards { display: grid; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .cards > * { border-left: 1px solid var(--border); border-top: 1px solid var(--border); }
+/* Списки с неполным последним рядом: рамка у каждой карточки, пустые ячейки без линий */
+.cards-open { display: grid; padding: 0 1px 1px 0; }
+.cards-open > * { border: 1px solid var(--border); margin: 0 -1px -1px 0; }
 
 /* Маркер под словом — жёлтый только фоном */
 .mark { background: linear-gradient(transparent 58%, var(--accent) 58%, var(--accent) 92%, transparent 92%); padding: 0 .08em; }

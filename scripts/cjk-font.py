@@ -26,13 +26,14 @@ def is_cjk(c: str) -> bool:
 
 
 # Библиотека (ключи иероглифов и др.) — отдельный шрифт: сотни знаков не должны утяжелять остальные страницы
-LIB_FILES = ("src/content/library/radicals.ts",)
-LIB_DIRS = ("src/app/library/",)
+LIB_FILES = ("src/components/lib-page.tsx",)
+LIB_DIRS = ("src/app/library/", "src/content/library/")
+NOT_LIB = ("src/content/library/index.ts",)  # названия коллекций есть в шапке — общий шрифт
 
 
 def is_lib(f: str) -> bool:
     r = os.path.relpath(f, ROOT)
-    return r in LIB_FILES or any(r.startswith(d) for d in LIB_DIRS)
+    return r not in NOT_LIB and (r in LIB_FILES or any(r.startswith(d) for d in LIB_DIRS))
 
 
 def site_chars(lib: bool = False) -> set[str]:

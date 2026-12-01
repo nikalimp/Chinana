@@ -30,8 +30,9 @@ const menus: Record<string, { items: MenuItem[]; all: string; wide?: boolean }> 
     wide: true,
   },
   "/library/": {
-    items: libraryCollections.map((c) => ({ href: c.href, title: c.title, sub: `${c.count} знаков`, zh: c.zh })),
+    items: libraryCollections.map((c) => ({ href: c.href, title: c.title, sub: c.count, zh: c.zh })),
     all: "Вся библиотека →",
+    wide: true,
   },
 };
 
