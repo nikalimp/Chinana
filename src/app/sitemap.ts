@@ -5,6 +5,7 @@ import { getPosts } from "@/lib/posts";
 import { getNews } from "@/lib/news";
 import { wikiArticles as answers } from "@/content/wiki";
 import { universities, unisChecked } from "@/content/universities";
+import { libPages } from "@/content/library/pages";
 import { cities, citiesChecked, cityPath } from "@/content/cities";
 
 export const dynamic = "force-static";
@@ -26,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...cities.map((c) => ({ url: `${site.url}${cityPath(c)}`, lastModified: citiesChecked, priority: 0.6 })),
     { url: `${site.url}/universities/`, lastModified: unisChecked, priority: 0.9 },
     ...universities.map((u) => ({ url: `${site.url}/universities/${u.slug}/`, lastModified: unisChecked, priority: 0.7 })),
-    ...(site.features.library ? [{ url: `${site.url}/library/`, priority: 0.7 }, { url: `${site.url}/library/radicals/`, priority: 0.7 }] : []),
+    ...(site.features.library ? [{ url: `${site.url}/library/`, priority: 0.7 }, { url: `${site.url}/library/radicals/`, priority: 0.7 }, ...libPages.map((p) => ({ url: `${site.url}${p.path}`, priority: 0.7 }))] : []),
     ...(site.features.news && news.length ? [{ url: `${site.url}/news/`, lastModified: news[0].date, priority: 0.7 }] : []),
     ...news.map((n) => ({ url: `${site.url}/news/${n.slug}/`, lastModified: n.date, priority: 0.5 })),
     { url: `${site.url}/contacts/`, priority: 0.6 },

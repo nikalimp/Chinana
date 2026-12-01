@@ -5,6 +5,7 @@ import { home } from "@/content/home";
 import { getPosts } from "./posts";
 import { getNews } from "./news";
 import { radicals } from "@/content/library/radicals";
+import { libPages } from "@/content/library/pages";
 import { wikiArticles as answers } from "@/content/wiki";
 import { universities, uniAnswer } from "@/content/universities";
 import { cities, cityAnswer, cityPath } from "@/content/cities";
@@ -47,7 +48,7 @@ ${cities.map((c) => `- [${c.nameRu}](${site.url}${cityPath(c)})`).join("\n")}
 ## Вузы Китая
 - [Каталог университетов](${site.url}/universities/): ${universities.length} вузов с ценами, грантами и требованиями HSK
 ${universities.map((u) => `- [${u.nameRu} (${u.nameZh})](${site.url}/universities/${u.slug}/)`).join("\n")}
-${site.features.library ? `\n## Библиотека\n- [214 ключей китайских иероглифов](${site.url}/library/radicals/): значение на русском, пиньинь, число черт и примеры — ${radicals.length} ключей словаря Канси\n` : ""}${getNews().length ? `\n## Новости вузов\n- [Лента новостей вузов Китая на русском](${site.url}/news/)\n${getNews().slice(0, 20).map((n) => `- [${n.title}](${site.url}/news/${n.slug}/): ${n.description}`).join("\n")}\n` : ""}${posts.length ? `\n## Статьи\n${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}/): ${p.description}`).join("\n")}\n` : ""}
+${site.features.library ? `\n## Библиотека\n- [214 ключей китайских иероглифов](${site.url}/library/radicals/): значение на русском, пиньинь, число черт и примеры — ${radicals.length} ключей словаря Канси\n${libPages.map((p) => `- [${p.h1} ${p.h1Accent}](${site.url}${p.path}): ${p.metaDescription}`).join("\n")}\n` : ""}${getNews().length ? `\n## Новости вузов\n- [Лента новостей вузов Китая на русском](${site.url}/news/)\n${getNews().slice(0, 20).map((n) => `- [${n.title}](${site.url}/news/${n.slug}/): ${n.description}`).join("\n")}\n` : ""}${posts.length ? `\n## Статьи\n${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}/): ${p.description}`).join("\n")}\n` : ""}
 ## О сервисе
 - ${site.tagline}
 - [Контакты](${site.url}/contacts/)
@@ -65,6 +66,6 @@ export function llmsFullTxt() {
   );
   const posts = getPosts().map((p) => `## ${p.title}\nURL: ${site.url}/blog/${p.slug}/\nДата: ${p.updated ?? p.date}\n\n${p.body}`);
   return plain(
-    `${llmsTxt()}\n---\n\n# Частые вопросы\n\n${home.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}\n\n---\n\n# Программы\n\n${blocks.join("\n\n")}\n\n---\n\n# Ответы\n\n${answers.map((a) => `## ${a.h1} ${a.h1Accent}\nURL: ${site.url}${a.path}\nФакты проверены: ${a.updated}\n\n${a.answer}\n\n${a.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}\n\nИсточники:\n${a.sources.map((x) => `- ${x.url}`).join("\n")}`).join("\n\n")}\n\n---\n\n# Города\n\n${cities.map((c) => `## ${c.nameRu}\nURL: ${site.url}${cityPath(c)}\n\n${cityAnswer(c)}`).join("\n\n")}\n\n---\n\n# Вузы\n\n${universities.map((u) => `## ${u.nameRu}\nURL: ${site.url}/universities/${u.slug}/\n\n${uniAnswer(u)}`).join("\n\n")}\n${posts.length ? `\n---\n\n# Статьи\n\n${posts.join("\n\n")}\n` : ""}`,
+    `${llmsTxt()}\n---\n\n# Частые вопросы\n\n${home.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}\n\n---\n\n# Программы\n\n${blocks.join("\n\n")}\n\n---\n\n# Ответы\n\n${answers.map((a) => `## ${a.h1} ${a.h1Accent}\nURL: ${site.url}${a.path}\nФакты проверены: ${a.updated}\n\n${a.answer}\n\n${a.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}\n\nИсточники:\n${a.sources.map((x) => `- ${x.url}`).join("\n")}`).join("\n\n")}\n\n---\n\n# Библиотека\n\n${libPages.map((p) => `## ${p.h1} ${p.h1Accent}\nURL: ${site.url}${p.path}\n\n${p.answer}\n\n${p.faq.map((f) => `- ${f.q} ${f.a}`).join("\n")}`).join("\n\n")}\n\n---\n\n# Города\n\n${cities.map((c) => `## ${c.nameRu}\nURL: ${site.url}${cityPath(c)}\n\n${cityAnswer(c)}`).join("\n\n")}\n\n---\n\n# Вузы\n\n${universities.map((u) => `## ${u.nameRu}\nURL: ${site.url}/universities/${u.slug}/\n\n${uniAnswer(u)}`).join("\n\n")}\n${posts.length ? `\n---\n\n# Статьи\n\n${posts.join("\n\n")}\n` : ""}`,
   );
 }
