@@ -1,6 +1,6 @@
 {
  "site": "https://chinana.ru/",
- "generated": "2026-12-05T05:46:25.147Z",
+ "generated": "2026-12-05T13:13:41.753Z",
  "period": {
   "current": [
    "2026-11-05",
@@ -2935,7 +2935,7 @@
    ]
   }
  ],
- "sitemapUrls": 150,
+ "sitemapUrls": 157,
  "pagesWithImpressions": 46,
  "bySection": {
   "/": {
@@ -2969,7 +2969,7 @@
    "impressions": 4
   },
   "/news/": {
-   "urls": 62,
+   "urls": 69,
    "withImpressions": 2,
    "clicks": 1,
    "impressions": 2
@@ -3141,7 +3141,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-11-14T20:31:12Z",
+   "lastCrawlTime": "2026-12-05T09:07:17Z",
    "googleCanonical": "https://chinana.ru/programs/language-year/",
    "userCanonical": "https://chinana.ru/programs/language-year/",
    "crawledAs": "MOBILE",
@@ -3211,7 +3211,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-11-14T20:22:42Z",
+   "lastCrawlTime": "2026-12-05T09:36:44Z",
    "googleCanonical": "https://chinana.ru/universities/fudan/",
    "userCanonical": "https://chinana.ru/universities/fudan/",
    "crawledAs": "MOBILE",
@@ -3239,7 +3239,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-11-14T17:48:55Z",
+   "lastCrawlTime": "2026-12-05T08:54:54Z",
    "googleCanonical": "https://chinana.ru/universities/hit/",
    "userCanonical": "https://chinana.ru/universities/hit/",
    "crawledAs": "MOBILE",
@@ -3466,7 +3466,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-04-peking-b8ddd5/",
+   "url": "https://chinana.ru/news/2026-12-05-sysu-e5e06d/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
@@ -3524,7 +3524,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-04-sysu-e3fa79/",
+   "url": "https://chinana.ru/news/2026-12-05-peking-abe7da/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
@@ -3568,7 +3568,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-04-tsinghua-dc0b02/",
+   "url": "https://chinana.ru/news/2026-12-05-sichuan-43f50c/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
@@ -3612,7 +3612,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-04-peking-0e8c42/",
+   "url": "https://chinana.ru/news/2026-12-05-sysu-17af77/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
@@ -3656,7 +3656,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-04-sysu-12f00c/",
+   "url": "https://chinana.ru/news/2026-12-05-zhejiang-798e21/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
@@ -3700,7 +3700,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-04-sjtu-bc6c0a/",
+   "url": "https://chinana.ru/news/2026-12-05-peking-512de9/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
@@ -3745,7 +3745,7 @@
    "richResults": []
   },
   {
-   "url": "https://chinana.ru/news/2026-12-03-peking-60a76c/",
+   "url": "https://chinana.ru/news/2026-12-05-zhejiang-12cc84/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
    "coverageState": "URL неизвестен Google",
