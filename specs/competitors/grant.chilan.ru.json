@@ -1,0 +1,47 @@
+{
+ "host": "grant.chilan.ru",
+ "date": "2026-12-05",
+ "url": "https://grant.chilan.ru/",
+ "title": "Обучение в Китае — стоимость, гранты, как поступить в университет | Grant.Chilan",
+ "description": "Расскажем, как поступить в китайский университет: сроки, документы, цены. Языковые и академические программы. Поддержка на всех этапах поступления. Обучение с грантом реально!",
+ "h1": "Обучение в ведущих университетах Китая",
+ "channels": [
+  "Telegram",
+  "VK",
+  "YouTube",
+  "Instagram",
+  "WhatsApp",
+  "TikTok",
+  "Pinterest",
+  "Max"
+ ],
+ "counters": [
+  "Яндекс Метрика"
+ ],
+ "widgets": [
+  "Квиз/калькулятор",
+  "Видео",
+  "Отзывы",
+  "Цены на сайте",
+  "Блог/статьи"
+ ],
+ "schema": [
+  "WebSite",
+  "SearchAction",
+  "EntryPoint",
+  "Organization",
+  "BreadcrumbList",
+  "ListItem",
+  "WebPage",
+  "WPHeader",
+  "WPFooter",
+  "ContactPoint"
+ ],
+ "llms": true,
+ "generator": "WordPress 7.0.2",
+ "sitemap": true,
+ "pagesCount": 0,
+ "fresh90": 0,
+ "sections": [],
+ "pages": []
+}
