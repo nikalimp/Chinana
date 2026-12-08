@@ -90,10 +90,11 @@
   },
   "channels": {
     "runner": "ci",
-    "telegram": "",
-    "telegram_public": "",
+    "telegram": "@chinana_ru",
+    "telegram_public": "https://t.me/s/chinana_ru",
     "max": null,
-    "enabled": false
+    "enabled": true,
+    "bot": "@nikalimpbot"
   },
   "notify": "telegram_bot",
   "analytics": {
