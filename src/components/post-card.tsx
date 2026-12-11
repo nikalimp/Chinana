@@ -8,7 +8,7 @@ export function PostCard({ p }: { p: Post }) {
       <div className="relative aspect-[16/9] overflow-hidden bg-secondary">
         {p.cover && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={p.cover} alt={p.coverAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
+          <img src={p.cover} width={2400} height={1260} alt={p.coverAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
         )}
       </div>
       <div className="flex flex-col px-[22px] pb-6 pt-5">
