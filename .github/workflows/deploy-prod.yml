@@ -1,0 +1,19 @@
+name: Deploy prod
+on:
+  workflow_dispatch:
+    inputs:
+      sha: { description: "Коммит с настроенной целью prod (пусто — текущий main)", required: false, default: "" }
+concurrency: { group: deploy, cancel-in-progress: false }
+jobs:
+  prod:
+    permissions: { contents: write }
+    uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
+    with:
+      target: prod
+      ref: ${{ inputs.sha || 'main' }}
+      adapter: ssh-ftp
+      site_dir: "."
+      out_dir: out
+      rsync_exclude: "api/config.php"
+      server_config: "api/config.php"
+    secrets: inherit
