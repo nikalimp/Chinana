@@ -13,7 +13,7 @@ export type OrgType =
   | "Store";
 
 export const site = {
-  url: "https://chinana.ru",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://chinana.ru",
   name: "Chinana",
   legalName: "Самозанятый Никита Алимпиев",
   // Тип организации в Schema.org — самый точный из подходящих: https://schema.org/LocalBusiness#subtypes

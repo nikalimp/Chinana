@@ -1,10 +1,6 @@
 # Выкладка сайта — вызов общего сценария nikalimp/deploy-kit (стандарт «Публикация — стандарт»).
 # Порядок: SSH (rsync) → если не прошёл, FTP → если упали оба, сборка в артефакте site-build и scripts/deploy-site.sh с Mac.
-# Значения with: повторяют publish.json. Секреты (Settings → Secrets and variables → Actions):
-#   FTP_HOST, FTP_USER, FTP_PASS, FTP_DIR (относительно корня FTP, со слешем; REG.RU — www/<домен>/) — обязательны;
-#   SSH_KEY, SSH_HOST, SSH_USER, SITE_DIR (абсолютный, со слешем), SSH_KNOWN_HOSTS — если SSH из Actions работает
-#   (у REG.RU порт 22 для GitHub закрыт — SSH-секреты не нужны, ключ только для scripts/deploy-site.sh с Mac).
-# Монорепо: у каждого приложения свой файл workflow, триггер on.push.paths — на его папку.
+# Адрес и секреты папки продакшена задаёт publish.json → targets.prod.
 name: Deploy
 on:
   push:
@@ -15,27 +11,23 @@ on:
   workflow_dispatch: {}
 concurrency: { group: deploy, cancel-in-progress: false }
 jobs:
-  # Очередь: статья дня из плана (ready, дата ≤ сегодня) → блог. Пишет её субботняя задача «Неделя — все проекты».
+  # Очередь публикует готовые статьи, дата которых уже наступила.
   queue:
     permissions: { contents: write }
     uses: nikalimp/deploy-kit/.github/workflows/queue.yml@main
     with:
       config: content/factory/content.config.json
-  site:
+  prod:
     needs: queue
     if: github.event_name != 'schedule' || needs.queue.outputs.published == 'true'
-    # без этой строки запуск падает со startup_failure: сценарий коммитит медиа обратно в репозиторий
     permissions: { contents: write }
     uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
     with:
-      ref: main  # выкладывать main вместе с коммитом очереди
-      adapter: ssh-ftp            # ssh-ftp | ftp | s3 | manual-zip | tilda
-      site_dir: "."               # монорепо: apps/site
-      out_dir: out                # Vite: dist
-      app_path: ""                # приложение в подпапке сайта: "test/app/"
-      rsync_exclude: "api/config.php"   # настройки формы заявок лежат только на сервере
-      server_config: "api/config.php"   # пишет deploy-kit из секретов LEAD_EMAIL_TO, LEAD_EMAIL_FROM, LEAD_TG_TOKEN, LEAD_TG_CHAT, LEAD_SALT
-      url: https://chinana.ru
-      # media_brand: путь к brand.json от site_dir. По умолчанию content/factory/brand.json;
-      # если завод ещё не переведён в content/factory/ — фактический путь (ECO-PRO: content/media/brand.json)
+      target: prod
+      ref: main
+      adapter: ssh-ftp
+      site_dir: "."
+      out_dir: out
+      rsync_exclude: "api/config.php"
+      server_config: "api/config.php"
     secrets: inherit

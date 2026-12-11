@@ -1,11 +1,9 @@
-# PR агента: проверка → автослияние → выкладка (deploy-kit pr.yml + site.yml). Стандарт — «Публикация — стандарт» §4.
-# Ветка claude/* с зелёным check сливается сама и сразу выкладывается этим же запуском:
-# слияние токеном GITHUB_TOKEN не запускает deploy.yml. Метка needs-nik или правка .github/ и publish.json — ждёт Ника.
-# Значения with: у job deploy — те же, что в deploy.yml (паспорт publish.json).
+# PR агента: проверка → автослияние → выкладка на рабочий домен.
+# Слияние через GITHUB_TOKEN не запускает deploy.yml.
 name: PR
 on:
   pull_request:
-    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+    types: [opened, synchronize, reopened, ready_for_review]
 concurrency: { group: "pr-${{ github.event.pull_request.number }}", cancel-in-progress: true }
 jobs:
   pr:
@@ -13,17 +11,18 @@ jobs:
     uses: nikalimp/deploy-kit/.github/workflows/pr.yml@main
     with:
       site_dir: "."
-  deploy:
+  prod:
     needs: pr
     if: needs.pr.outputs.merged == 'true'
     concurrency: { group: deploy, cancel-in-progress: false }
     permissions: { contents: write }
     uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
     with:
+      target: prod
       ref: main
       adapter: ssh-ftp
       site_dir: "."
       out_dir: out
       rsync_exclude: "api/config.php"
-      url: https://chinana.ru
+      server_config: "api/config.php"
     secrets: inherit
