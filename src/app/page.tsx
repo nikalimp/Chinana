@@ -26,7 +26,9 @@ export default function Home() {
       <section className="relative overflow-hidden pb-[clamp(64px,9vw,120px)] pt-[clamp(56px,8vw,104px)] text-center">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/hero-ukiyoe.jpg"
+          src="/hero-ukiyoe.webp"
+          srcSet="/hero-ukiyoe-mobile.webp 900w, /hero-ukiyoe.webp 1600w"
+          sizes="100vw"
           alt=""
           aria-hidden="true"
           width={1600}
