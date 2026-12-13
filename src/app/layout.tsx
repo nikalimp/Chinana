@@ -29,10 +29,37 @@ export const metadata: Metadata = {
   verification: { yandex: site.yandexVerification },
 };
 
-// Метрика грузится после загрузки страницы, когда браузер свободен: не мешает первому экрану (TBT в Lighthouse).
-// Очередь ym() создаётся сразу, поэтому вызовы до загрузки tag.js не теряются.
-const metrikaScript = (id: number) =>
-  `(function(m,e,t,r,i){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();function go(){for(var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r)return}var k=e.createElement(t),a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)}function idle(){(m.requestIdleCallback||function(f){setTimeout(f,1500)})(go,{timeout:4000})}e.readyState==='complete'?idle():m.addEventListener('load',idle)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=${id}','ym');ym(${id},'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});`;
+// Команды Метрики сразу попадают в очередь. Сетевой скрипт загружается после первого кадра.
+const metrikaScript = (id: number) => `
+  (function () {
+    const ym = window.ym = window.ym || function () {
+      (ym.a = ym.a || []).push(arguments);
+    };
+    ym.l = Date.now();
+    ym(${id}, "init", {
+      ssr: true, webvisor: true, clickmap: true, referrer: document.referrer,
+      url: location.href, accurateTrackBounce: true, trackLinks: true
+    });
+    const src = "https://mc.yandex.ru/metrika/tag.js?id=${id}";
+    function load() {
+      if (Array.from(document.scripts).some((script) => script.src === src)) return;
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = src;
+      document.head.appendChild(script);
+    }
+    function afterLoad() {
+      setTimeout(function () {
+        if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 1500 });
+        else load();
+      }, 1500);
+    }
+    if (document.readyState === "complete") afterLoad();
+    else window.addEventListener("load", afterLoad, { once: true });
+    window.addEventListener("pointerdown", load, { once: true, passive: true });
+    window.addEventListener("keydown", load, { once: true });
+  })();
+`;
 
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.classList.add('dark')}catch(e){}})()`;
 

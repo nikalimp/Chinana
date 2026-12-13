@@ -93,7 +93,7 @@ export default function Home() {
         </Container>
       </Section>
 
-      <Section id="unis" className="[content-visibility:auto] [contain-intrinsic-size:auto_720px]">
+      <Section id="unis">
         <Container>
           <SectionHead title={home.unisHead.title} accent={home.unisHead.accent} text={home.unisHead.text} />
           <UniMap />
