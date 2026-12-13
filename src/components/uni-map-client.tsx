@@ -127,7 +127,7 @@ export function UniMapClient({ path, viewBox, cities, unis }: { path: string; vi
         <ul className="mt-1 min-h-0 flex-1 overflow-y-auto overscroll-contain">
           {shown.map((u) => (
             <li key={u.slug}>
-              <Link href={u.href} className="flex items-baseline gap-2 border-b border-grid-line py-2 hover:text-primary">
+              <Link href={u.href} prefetch={false} className="flex items-baseline gap-2 border-b border-grid-line py-2 hover:text-primary">
                 <span lang="zh-Hans" className="w-[3.2em] shrink-0 whitespace-nowrap font-zh text-sm font-black text-primary">{u.zh}</span>
                 <span className="flex-1">{u.name}</span>
                 {!city && <span className="font-mono text-xs text-muted-foreground">{u.city}</span>}

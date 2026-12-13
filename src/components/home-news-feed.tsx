@@ -28,7 +28,7 @@ export function HomeNewsFeed({ items }: { items: HomeNewsItem[] }) {
       <ul className="cards grid-cols-1">
         {visible.map((n) => (
           <li key={n.slug} className="bg-card">
-            <Link href={`/news/${n.slug}/`} className="group block px-[22px] pb-6 pt-5 transition-colors hover:bg-card-hover">
+            <Link href={`/news/${n.slug}/`} prefetch={false} className="group block px-[22px] pb-6 pt-5 transition-colors hover:bg-card-hover">
               <p className="font-mono text-xs uppercase text-muted-foreground">
                 <time dateTime={n.date}>{n.dateLabel}</time>, {n.topicLabel}
                 {n.uniNames && <>, {n.uniNames}</>}
