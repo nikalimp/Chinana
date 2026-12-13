@@ -15,6 +15,30 @@ function walk(dir, ext) {
 }
 
 export default async ({ ROOT, OUT, fail, ok }) => {
+  const articleDirs = ["content/blog", "content/factory/drafts"];
+  const articleSlugs = new Set(articleDirs.flatMap((dir) => {
+    const folder = path.join(ROOT, dir);
+    if (!fs.existsSync(folder)) return [];
+    return fs.readdirSync(folder)
+      .filter((file) => file.endsWith(".md") && !file.startsWith("_"))
+      .map((file) => path.basename(file, ".md"));
+  }));
+  const badCovers = [];
+  for (const slug of articleSlugs) {
+    const specPath = path.join(ROOT, "content/media", `${slug}.json`);
+    const cover = fs.existsSync(specPath) ? JSON.parse(fs.readFileSync(specPath, "utf8")).cover : null;
+    if (cover?.layout !== "illustration" || cover.style !== "ukiyoe") {
+      badCovers.push(`${slug}: укажите layout illustration и style ukiyoe в медиа-спецификации`);
+    }
+    const imagePath = path.join(ROOT, "public/blog", slug, "cover.jpg");
+    const image = fs.statSync(imagePath, { throwIfNoEntry: false });
+    if (!image?.isFile() || !image.size) {
+      badCovers.push(`${slug}: добавьте public/blog/${slug}/cover.jpg`);
+    }
+  }
+  if (badCovers.length) fail(`Обложки статей Chinana — ${badCovers.join("; ")}`);
+  else ok(`Художественные обложки Chinana: ${articleSlugs.size}`);
+
   // Иероглифы на страницах должны быть в подмножестве шрифта (scripts/cjk-font.py), иначе браузер покажет системный шрифт
   const chars = (file) => new Set([...(fs.readFileSync(path.join(ROOT, file), "utf8").match(/chars: (.*) \*\//)?.[1] ?? "")]);
   const covered = chars("src/app/zh-font.css");
