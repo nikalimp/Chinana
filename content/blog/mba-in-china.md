@@ -1,7 +1,7 @@
 ---
 title: "MBA в Китае: программы на английском, цены и гранты"
 seoTitle: "MBA в Китае на английском: топ-4 школы, цены и гранты 2026"
-description: "Сколько стоит MBA на английском в Китае в 2026 году: сравнение CEIBS, Tsinghua, Fudan и Peking University, требования к GMAT и опыту, доступные гранты и стипендии."
+description: "Сколько стоит MBA на английском в Китае в 2026 году: CEIBS, Tsinghua, Fudan и Peking University, требования к GMAT и опыту, гранты и стипендии."
 date: 2026-12-01
 cover: /blog/mba-in-china/cover.jpg
 coverAlt: "MBA в Китае: программы на английском, цены и гранты"
