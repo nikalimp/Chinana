@@ -39,6 +39,18 @@ for (const f of [path.join(ROOT, "content/factory/.env")]) {
 const today = new Date();
 const todayIso = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 const daysAgo = (iso) => (Date.parse(todayIso) - Date.parse(iso)) / 86400000;
+
+// Уже вышедшие новости: одинаковый title на двух страницах снимает балл geo-check (P2) и роняет проверку сайта
+const TITLE_MAX = 65;
+const normTitle = (t) => String(t ?? "").toLowerCase().replace(/ё/g, "е").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const existing = fs.existsSync(NEWS_DIR)
+  ? fs.readdirSync(NEWS_DIR).filter((f) => f.endsWith(".md")).map((f) => {
+      const src = fs.readFileSync(path.join(NEWS_DIR, f), "utf8");
+      return { date: f.slice(0, 10), uni: src.match(/^universities:\s*(\S+)/m)?.[1] ?? "", title: JSON.parse(src.match(/^title:\s*(".*")\s*$/m)?.[1] ?? '""') };
+    })
+  : [];
+const usedTitles = new Set(existing.map((n) => normTitle(n.title)));
+const recentTitles = (uni) => existing.filter((n) => daysAgo(n.date) <= 30 && (!uni || n.uni === uni)).map((n) => `- ${n.title}`);
 const log = (...a) => console.log(...a);
 
 const unis = JSON.parse(fs.readFileSync(path.join(ROOT, "src/content/data/universities.json"), "utf8"));
@@ -115,9 +127,14 @@ async function select(cands) {
   const prompt = `Ты редактор русскоязычного сайта о поступлении в вузы Китая для взрослых из России (Chinana). Ниже — заголовки со страниц вузов (китайский или английский).
 Выбери до ${LIMIT_TOTAL} новостей, полезных взрослому иностранцу, который думает учиться или работать в Китае: набор и сроки подачи, новые программы, стипендии и гранты, экзамены (HSK, CSCA), рейтинги, жизнь иностранных студентов и кампус, крупные научные достижения, карьера и стажировки, сотрудничество с Россией.
 Не бери: партийную и идеологическую работу, внутренние совещания, визиты делегаций без пользы для студента, списки фамилий, объявления о закупках, спорт и концерты, если они не про иностранных студентов.
+Не бери событие, о котором уже есть новость на сайте (список ниже), даже если источник другой. Не бери еженедельные расписания и графики записи, если на сайте уже есть такая новость этого вуза.
 Не больше ${LIMIT_PER_UNI} новостей на один вуз. Если полезного нет — верни [].
 Ответ — только JSON-массив без пояснений: [{"i": номер, "topic": одно из ${TOPICS.join("|")}}]
 
+Уже на сайте за 30 дней:
+${recentTitles().join("\n") || "—"}
+
+Заголовки для отбора:
 ${list}`;
   const picked = parseJson(await ai(prompt));
   return picked.filter((p) => cands[p.i] && TOPICS.includes(p.topic)).map((p) => ({ ...cands[p.i], topic: p.topic }));
@@ -144,7 +161,9 @@ ${page.text.slice(0, 6000)}
 - Цитата из источника — не больше одной и не длиннее 15 слов.
 - Не обещай поступление и не пиши «гарантируем». Имена людей — по-русски, в скобках можно оригинал.
 - Не пиши строку «Источник» — сайт добавит её сам.
-- title — 50–90 знаков, по-русски, с названием вуза; description — 120–160 знаков.
+- title — 40–${TITLE_MAX} знаков с пробелами, по-русски, с названием вуза (можно короткое: «Харбинский политех», «Цинхуа»); description — 120–160 знаков.
+- title не повторяет заголовки этого вуза, которые уже есть на сайте:
+${recentTitles(item.uni).join("\n") || "—"}
 - topic — одно из: ${TOPICS.join(", ")}.
 - published — дата публикации в источнике в формате ГГГГ-ММ-ДД или "".
 Если в тексте нет содержательной новости (только меню, список ссылок или пусто) — верни {"skip": true}.
@@ -181,7 +200,8 @@ ${n.body.trim()}
 
 function valid(n) {
   if (!n || n.skip) return "пропуск по решению ИИ";
-  if (!n.title || n.title.length < 20 || n.title.length > 120) return "заголовок";
+  if (!n.title || n.title.length < 20 || n.title.length > TITLE_MAX) return `заголовок (${n.title?.length ?? 0} знаков, нужно 20–${TITLE_MAX})`;
+  if (usedTitles.has(normTitle(n.title))) return "заголовок уже есть на сайте";
   if (!n.description || n.description.length < 60) return "описание";
   const words = (n.body || "").split(/\s+/).filter(Boolean).length;
   if (words < 80) return `мало слов (${words})`;
@@ -229,6 +249,7 @@ for (const item of picked) {
     if (why) { log(`  — ${item.uni}: ${why}`); continue; }
     if (DRY) { log(`  ✓ ${item.uni}: ${n.title}`); continue; }
     done.push(save(item, n));
+    usedTitles.add(normTitle(n.title));
     log(`  ✓ ${item.uni}: ${n.title}`);
   } catch (e) {
     log(`  — ${item.uni}: ошибка ИИ ${e.message.slice(0, 200)}`);
