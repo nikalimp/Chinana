@@ -1,0 +1,1129 @@
+{
+ "host": "chinana.ru",
+ "generated": "2026-12-19T10:01:33.455Z",
+ "period": [
+  "2026-11-21",
+  "2026-12-18"
+ ],
+ "webmaster": {
+  "host": "https://chinana.ru/",
+  "sitemapAdded": {
+   "url": "https://chinana.ru/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://chinana.ru/ verified=true"
+  ],
+  "summary": {
+   "sqi": 0,
+   "excluded_pages_count": 1,
+   "searchable_pages_count": 1,
+   "site_problems": {}
+  },
+  "queries": {
+   "count": 0,
+   "queries": [],
+   "date_from": "2026-11-21",
+   "date_to": "2026-12-15"
+  },
+  "history": {
+   "indicators": {
+    "TOTAL_SHOWS": [
+     {
+      "date": "2026-11-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-11-23T00:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-11-24T00:00:00.000+03:00",
+      "value": 11
+     },
+     {
+      "date": "2026-11-25T00:00:00.000+03:00",
+      "value": 11
+     },
+     {
+      "date": "2026-11-26T00:00:00.000+03:00",
+      "value": 13
+     },
+     {
+      "date": "2026-11-27T00:00:00.000+03:00",
+      "value": 9
+     },
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 11
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 9
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 11
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 8
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 8
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 10
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 9
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 14
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 18
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 0
+     }
+    ],
+    "TOTAL_CLICKS": [
+     {
+      "date": "2026-11-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-24T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-11-25T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-26T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-27T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "indexing": {
+   "indicators": {
+    "HTTP_2XX": [
+     {
+      "date": "2026-12-02T08:00:00.000+03:00",
+      "value": 35
+     },
+     {
+      "date": "2026-12-04T09:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-05T09:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-06T09:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-07T09:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-08T08:00:00.000+03:00",
+      "value": 11
+     },
+     {
+      "date": "2026-12-09T08:00:00.000+03:00",
+      "value": 10
+     },
+     {
+      "date": "2026-12-10T11:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-14T22:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-15T20:00:00.000+03:00",
+      "value": 8
+     },
+     {
+      "date": "2026-12-16T22:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-17T07:00:00.000+03:00",
+      "value": 5
+     }
+    ]
+   }
+  },
+  "inSearch": {
+   "history": [
+    {
+     "date": "2026-12-14T17:30:01.923+03:00",
+     "value": 1
+    }
+   ]
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114137119,
+   "site": "chinana.ru",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    86,
+    83,
+    74.41860465,
+    13.61627907
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      70,
+      68,
+      80,
+      14.57142857
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      8,
+      8,
+      25,
+      11.625
+     ]
+    },
+    {
+     "key": "Social network traffic",
+     "values": [
+      4,
+      4,
+      100,
+      0.25
+     ]
+    },
+    {
+     "key": "Internal traffic",
+     "values": [
+      2,
+      2,
+      50,
+      21
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    16,
+    16,
+    50,
+    9.4375
+   ],
+   "rows": [
+    {
+     "key": "google.com",
+     "values": [
+      6,
+      6,
+      33.33333333,
+      10.33333333
+     ]
+    },
+    {
+     "key": "chinana.ru",
+     "values": [
+      2,
+      2,
+      50,
+      21
+     ]
+    },
+    {
+     "key": "facebook.com",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "aimanhunt.online",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "instagram.com",
+     "values": [
+      1,
+      1,
+      100,
+      1
+     ]
+    },
+    {
+     "key": "m.facebook.com",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "nikalimp.ru",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "ya.ru",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "yandex.ru",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  "ai": [
+   {
+    "key": "ya.ru",
+    "values": [
+     1,
+     1,
+     0,
+     16
+    ]
+   }
+  ],
+  "landing": {
+   "totals": [
+    86,
+    83,
+    74.41860465,
+    13.61627907
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      76,
+      74,
+      80.26315789,
+      13.15789474
+     ]
+    },
+    {
+     "key": "/universities/zhejiang/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/blog/",
+     "values": [
+      1,
+      1,
+      0,
+      42
+     ]
+    },
+    {
+     "key": "/blog/chinese-new-year-2027/",
+     "values": [
+      1,
+      1,
+      0,
+      17
+     ]
+    },
+    {
+     "key": "/library/radicals/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/news/2026-11-18-wuhan-6ba707/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/news/2026-12-07-peking-6e30aa/",
+     "values": [
+      1,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "key": "/programs/foundation/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/programs/language-year/",
+     "values": [
+      1,
+      1,
+      0,
+      65
+     ]
+    },
+    {
+     "key": "/universities/blcu/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    153,
+    138,
+    74.50980392,
+    52.46405229
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      136,
+      122,
+      80.14705882,
+      31.93382353
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/programs/language-year/",
+     "values": [
+      2,
+      2,
+      0,
+      34
+     ]
+    },
+    {
+     "key": "/universities/zhejiang/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/wiki/academic-year/",
+     "values": [
+      2,
+      2,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/blog/",
+     "values": [
+      1,
+      1,
+      0,
+      42
+     ]
+    },
+    {
+     "key": "/blog/chinese-new-year-2027/",
+     "values": [
+      1,
+      1,
+      0,
+      17
+     ]
+    },
+    {
+     "key": "/library/radicals/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/news/2026-11-18-wuhan-6ba707/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/news/2026-12-07-peking-6e30aa/",
+     "values": [
+      1,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "key": "/products/Magnitnie_prisoski",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/programs/foundation/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/universities/blcu/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/universities/tongji/",
+     "values": [
+      1,
+      1,
+      0,
+      3464
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    86,
+    83
+   ],
+   "rows": [
+    {
+     "key": "2026-11-21",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-11-22",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-11-24",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-11-25",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-11-26",
+     "values": [
+      8,
+      8
+     ]
+    },
+    {
+     "key": "2026-11-27",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-11-28",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      5,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-05",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-06",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-07",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-08",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-09",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-10",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-11",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-12",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-13",
+     "values": [
+      7,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-14",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-15",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-17",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-18",
+     "values": [
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    0
+   ],
+   "rows": []
+  },
+  "leads": {
+   "goals": [
+    {
+     "id": 680094072,
+     "name": "Автоцель: отправка формы"
+    },
+    {
+     "id": 685916218,
+     "name": "Заявка отправлена (lead_sent)"
+    },
+    {
+     "id": 685916287,
+     "name": "Открыта форма заявки (lead_open)"
+    }
+   ],
+   "bySource": {
+    "totals": [
+     0,
+     0,
+     0
+    ],
+    "rows": []
+   },
+   "byLanding": {
+    "totals": [
+     0,
+     0,
+     0
+    ],
+    "rows": []
+   },
+   "daily": {
+    "totals": [
+     0,
+     0,
+     0
+    ],
+    "rows": []
+   },
+   "byLanding90": {
+    "totals": [
+     0,
+     0,
+     0
+    ],
+    "rows": []
+   }
+  }
+ }
+}

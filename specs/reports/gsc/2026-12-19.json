@@ -1,0 +1,3796 @@
+{
+ "site": "sc-domain:chinana.ru",
+ "generated": "2026-12-19T10:01:30.506Z",
+ "period": {
+  "current": [
+   "2026-11-19",
+   "2026-12-16"
+  ],
+  "previous": [
+   "2026-10-22",
+   "2026-11-18"
+  ]
+ },
+ "totals": {
+  "current": {
+   "clicks": 5,
+   "impressions": 492,
+   "ctr": 1.02,
+   "position": 17.4
+  },
+  "previous": {
+   "clicks": 3,
+   "impressions": 1143,
+   "ctr": 0.26,
+   "position": 12.9
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-11-19",
+   "clicks": 0,
+   "impressions": 116,
+   "ctr": 0,
+   "position": 13.3
+  },
+  {
+   "date": "2026-11-20",
+   "clicks": 1,
+   "impressions": 206,
+   "ctr": 0.49,
+   "position": 11.3
+  },
+  {
+   "date": "2026-11-21",
+   "clicks": 2,
+   "impressions": 64,
+   "ctr": 3.13,
+   "position": 9.9
+  },
+  {
+   "date": "2026-11-22",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "date": "2026-11-23",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "date": "2026-11-24",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "date": "2026-11-25",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 55.8
+  },
+  {
+   "date": "2026-11-26",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "date": "2026-11-27",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "date": "2026-11-28",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-11-29",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "date": "2026-11-30",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 33.1
+  },
+  {
+   "date": "2026-12-01",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "date": "2026-12-03",
+   "clicks": 0,
+   "impressions": 48,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "date": "2026-12-05",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.2
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.3
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 25,
+   "position": 3.8
+  },
+  {
+   "date": "2026-12-12",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.3
+  },
+  {
+   "date": "2026-12-13",
+   "clicks": 1,
+   "impressions": 6,
+   "ctr": 16.67,
+   "position": 24.5
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "date": "2026-12-16",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  }
+ ],
+ "pages": [
+  {
+   "key": "https://chinana.ru/library/radicals/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 24.8,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/news/2026-11-18-wuhan-6ba707/",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 3,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/programs/foundation/",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 25,
+   "position": 8.8,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/zhejiang/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 38.4,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/wiki/academic-year/",
+   "clicks": 1,
+   "impressions": 44,
+   "ctr": 2.27,
+   "position": 9.5,
+   "prev": {
+    "clicks": 2,
+    "impressions": 100,
+    "ctr": 2,
+    "position": 9.2
+   }
+  },
+  {
+   "key": "https://chinana.ru/",
+   "clicks": 0,
+   "impressions": 59,
+   "ctr": 0,
+   "position": 52.3,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "clicks": 0,
+   "impressions": 255,
+   "ctr": 0,
+   "position": 10.7,
+   "prev": {
+    "clicks": 0,
+    "impressions": 887,
+    "ctr": 0,
+    "position": 10.3
+   }
+  },
+  {
+   "key": "https://chinana.ru/blog/chopsticks/",
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 13.3,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/news/2026-11-18-zhejiang-ffff26/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/universities/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 95.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 82
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/blcu/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/universities/bnu/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/dlut/",
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 5.3,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/universities/jilin/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 20
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/nanjing/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 42,
+   "prev": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 61
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/nankai/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/universities/peking/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 49.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/sjtu/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/universities/sysu/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/ustc/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 31,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 17
+   }
+  },
+  {
+   "key": "https://chinana.ru/universities/wuhan/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 4.3,
+   "prev": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 5.8
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/budget/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 8.3
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/cities/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 7.6
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/cities/guangzhou/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/wiki/cities/nanjing/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/cost/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55,
+   "prev": {
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 34.3
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/csc/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 15.3,
+   "prev": {
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 6
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/csca/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 46.3
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/diploma-recognition/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 12.9,
+   "prev": {
+    "clicks": 0,
+    "impressions": 21,
+    "ctr": 0,
+    "position": 12.7
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/documents/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 47.7,
+   "prev": {
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 8
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/hsk/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7,
+   "prev": {
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 48.3
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/language-courses/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 60
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/language-to-degree/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5,
+   "prev": null
+  },
+  {
+   "key": "https://chinana.ru/wiki/payments/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 42.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 69
+   }
+  },
+  {
+   "key": "https://chinana.ru/wiki/student-visa/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 58.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 29.7
+   }
+  },
+  {
+   "key": "https://www.chinana.ru/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10.8,
+   "prev": {
+    "clicks": 0,
+    "impressions": 43,
+    "ctr": 0,
+    "position": 32.1
+   }
+  }
+ ],
+ "pages90": [
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "clicks": 3,
+   "impressions": 144,
+   "ctr": 2.08,
+   "position": 9.3
+  },
+  {
+   "page": "https://chinana.ru/library/radicals/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 24.8
+  },
+  {
+   "page": "https://chinana.ru/news/2026-11-18-wuhan-6ba707/",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 100,
+   "position": 3
+  },
+  {
+   "page": "https://chinana.ru/programs/foundation/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 7.8
+  },
+  {
+   "page": "https://chinana.ru/universities/tongji/",
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 33.33,
+   "position": 6
+  },
+  {
+   "page": "https://chinana.ru/universities/zhejiang/",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 38.4
+  },
+  {
+   "page": "https://chinana.ru/",
+   "clicks": 0,
+   "impressions": 59,
+   "ctr": 0,
+   "position": 52.3
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "clicks": 0,
+   "impressions": 1142,
+   "ctr": 0,
+   "position": 10.3
+  },
+  {
+   "page": "https://chinana.ru/blog/chopsticks/",
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 13.3
+  },
+  {
+   "page": "https://chinana.ru/contacts/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://chinana.ru/news/2026-11-18-zhejiang-ffff26/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://chinana.ru/programs/language-year/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "page": "https://chinana.ru/programs/master/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 89.5
+  },
+  {
+   "page": "https://chinana.ru/universities/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 91
+  },
+  {
+   "page": "https://chinana.ru/universities/blcu/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://chinana.ru/universities/bnu/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
+   "page": "https://chinana.ru/universities/dlut/",
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 5.3
+  },
+  {
+   "page": "https://chinana.ru/universities/fudan/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "page": "https://chinana.ru/universities/heilongjiang/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://chinana.ru/universities/hit/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://chinana.ru/universities/jilin/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 15.7
+  },
+  {
+   "page": "https://chinana.ru/universities/nanjing/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 54.7
+  },
+  {
+   "page": "https://chinana.ru/universities/nankai/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://chinana.ru/universities/peking/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 35.3
+  },
+  {
+   "page": "https://chinana.ru/universities/sichuan/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://chinana.ru/universities/sjtu/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://chinana.ru/universities/sysu/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://chinana.ru/universities/tsinghua/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://chinana.ru/universities/ustc/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "page": "https://chinana.ru/universities/wuhan/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://chinana.ru/universities/xiamen/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://chinana.ru/wiki/budget/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 6.4
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/changchun/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/guangzhou/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/hangzhou/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/nanjing/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 14.5
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/wuhan/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 26.5
+  },
+  {
+   "page": "https://chinana.ru/wiki/cost/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 39.5
+  },
+  {
+   "page": "https://chinana.ru/wiki/csc/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 11.3
+  },
+  {
+   "page": "https://chinana.ru/wiki/csca/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 38.6
+  },
+  {
+   "page": "https://chinana.ru/wiki/diploma-recognition/",
+   "clicks": 0,
+   "impressions": 30,
+   "ctr": 0,
+   "position": 12.7
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 35.8
+  },
+  {
+   "page": "https://chinana.ru/wiki/hsk/",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 44.2
+  },
+  {
+   "page": "https://chinana.ru/wiki/language-courses/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33.5
+  },
+  {
+   "page": "https://chinana.ru/wiki/language-to-degree/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "page": "https://chinana.ru/wiki/payments/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 64.6
+  },
+  {
+   "page": "https://chinana.ru/wiki/student-visa/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41.2
+  },
+  {
+   "page": "https://www.chinana.ru/",
+   "clicks": 0,
+   "impressions": 47,
+   "ctr": 0,
+   "position": 30.3
+  }
+ ],
+ "pagesLost": [
+  {
+   "page": "https://chinana.ru/universities/tongji/",
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 33.33,
+   "position": 6
+  },
+  {
+   "page": "https://chinana.ru/contacts/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://chinana.ru/programs/language-year/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "page": "https://chinana.ru/programs/master/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 89.5
+  },
+  {
+   "page": "https://chinana.ru/universities/fudan/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 63
+  },
+  {
+   "page": "https://chinana.ru/universities/heilongjiang/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://chinana.ru/universities/hit/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "page": "https://chinana.ru/universities/sichuan/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://chinana.ru/universities/tsinghua/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://chinana.ru/universities/xiamen/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/changchun/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/hangzhou/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://chinana.ru/wiki/cities/wuhan/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 26.5
+  }
+ ],
+ "queries": [
+  {
+   "key": "chinese new year 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81,
+   "prev": null
+  },
+  {
+   "key": "csc 4",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 87,
+   "prev": null
+  },
+  {
+   "key": "csca цена",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "rbnfqcrbq yjdsq ujl 2027",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 11,
+   "prev": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 10.4
+   }
+  },
+  {
+   "key": "апостиль в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48,
+   "prev": null
+  },
+  {
+   "key": "апостиль диплома для китая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48,
+   "prev": null
+  },
+  {
+   "key": "апостиль документов китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50,
+   "prev": null
+  },
+  {
+   "key": "апостиль китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44,
+   "prev": null
+  },
+  {
+   "key": "бесплатная учеба в китае",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "бесплатное обучение в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   }
+  },
+  {
+   "key": "все ключи китайского языка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60,
+   "prev": null
+  },
+  {
+   "key": "вузы в китае для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "вузы китая для русских",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 18
+   }
+  },
+  {
+   "key": "высшее образование в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37,
+   "prev": null
+  },
+  {
+   "key": "грант китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24,
+   "prev": null
+  },
+  {
+   "key": "грант на поступление в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 24
+   }
+  },
+  {
+   "key": "институт в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 18
+   }
+  },
+  {
+   "key": "как поступить в китай из россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58,
+   "prev": null
+  },
+  {
+   "key": "как поступить в китай на бюджет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 42.5
+   }
+  },
+  {
+   "key": "как поступить в китайский вуз бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58,
+   "prev": null
+  },
+  {
+   "key": "как поступить в университет в китае бесплатно для россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90,
+   "prev": null
+  },
+  {
+   "key": "каникулы в китае 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "карта для оплаты в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42,
+   "prev": null
+  },
+  {
+   "key": "кит нг 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5,
+   "prev": null
+  },
+  {
+   "key": "китай обучение",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51,
+   "prev": null
+  },
+  {
+   "key": "китай праздники 2027",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.4,
+   "prev": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 9
+   }
+  },
+  {
+   "key": "китайские институты для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   }
+  },
+  {
+   "key": "китайский апостиль",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54,
+   "prev": null
+  },
+  {
+   "key": "китайский диплом в россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16,
+   "prev": {
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 13.3
+   }
+  },
+  {
+   "key": "китайский календарь 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "китайский новй год 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "китайский новый год 2027",
+   "clicks": 0,
+   "impressions": 216,
+   "ctr": 0,
+   "position": 10.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 770,
+    "ctr": 0,
+    "position": 10.3
+   }
+  },
+  {
+   "key": "китайский новый год 2027 выходные",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": {
+    "clicks": 0,
+    "impressions": 13,
+    "ctr": 0,
+    "position": 9.5
+   }
+  },
+  {
+   "key": "китайский новый год 2027 выходные дни",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   }
+  },
+  {
+   "key": "китайский новый год 2027 сколько длится",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "китайский язык вузы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99,
+   "prev": null
+  },
+  {
+   "key": "китайцы едят палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "когда в китае начинается учебный год",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9,
+   "prev": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 10.4
+   }
+  },
+  {
+   "key": "когда заканчивается учебный год в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 14.8
+   }
+  },
+  {
+   "key": "когда китайский новый год 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   }
+  },
+  {
+   "key": "когда китайский новый год в 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "когда китайский новый год в 2027 году",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7,
+   "prev": {
+    "clicks": 0,
+    "impressions": 13,
+    "ctr": 0,
+    "position": 11.1
+   }
+  },
+  {
+   "key": "когда начинается учебный год в китае",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 9.2,
+   "prev": {
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 8.1
+   }
+  },
+  {
+   "key": "когда начинается учебный год в китае в университете",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8
+   }
+  },
+  {
+   "key": "котируется ли китайский диплом в россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 36
+   }
+  },
+  {
+   "key": "кто ест палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "легализация диплома китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43,
+   "prev": null
+  },
+  {
+   "key": "легализация диплома об образовании в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47,
+   "prev": null
+  },
+  {
+   "key": "магистратура в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 79
+   }
+  },
+  {
+   "key": "магистратура в китае для русских бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 56
+   }
+  },
+  {
+   "key": "магистратура китай гранты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 57.5
+   }
+  },
+  {
+   "key": "можно ли поступить в китай на бюджет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 43
+   }
+  },
+  {
+   "key": "на кого можно поступить в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52,
+   "prev": null
+  },
+  {
+   "key": "научно технический университет китая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30,
+   "prev": null
+  },
+  {
+   "key": "научно-технический университет китая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 29
+   }
+  },
+  {
+   "key": "образование в китае для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61,
+   "prev": null
+  },
+  {
+   "key": "образование в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67,
+   "prev": null
+  },
+  {
+   "key": "обучение в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51,
+   "prev": null
+  },
+  {
+   "key": "обучение в китае для россиян",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 53,
+   "prev": null
+  },
+  {
+   "key": "обучение в китае для русских без знания языка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42,
+   "prev": null
+  },
+  {
+   "key": "обучение в китае после 9 класса для русских бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50,
+   "prev": null
+  },
+  {
+   "key": "обучение в китае после колледжа",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32,
+   "prev": null
+  },
+  {
+   "key": "обучение студентов в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 107,
+   "prev": null
+  },
+  {
+   "key": "пекинский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90,
+   "prev": null
+  },
+  {
+   "key": "получение высшего образования в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62,
+   "prev": null
+  },
+  {
+   "key": "помощь в поступлении в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40,
+   "prev": null
+  },
+  {
+   "key": "поступить в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   }
+  },
+  {
+   "key": "поступить в китай бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51,
+   "prev": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 35.8
+   }
+  },
+  {
+   "key": "поступить в китайский вуз",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42,
+   "prev": null
+  },
+  {
+   "key": "поступить в китайский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45,
+   "prev": null
+  },
+  {
+   "key": "поступить учиться в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54,
+   "prev": null
+  },
+  {
+   "key": "поступление в китай",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 50.5,
+   "prev": null
+  },
+  {
+   "key": "поступление в китай без знания языка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88,
+   "prev": null
+  },
+  {
+   "key": "поступление в китай из россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52,
+   "prev": null
+  },
+  {
+   "key": "поступление в китай после 11 класса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47,
+   "prev": null
+  },
+  {
+   "key": "поступление в китайский вуз",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48,
+   "prev": null
+  },
+  {
+   "key": "почему азиаты едят палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23,
+   "prev": null
+  },
+  {
+   "key": "почему китайцы едят палочками",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "почему японцы едят палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35,
+   "prev": null
+  },
+  {
+   "key": "праздники в китае в 2027 году",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "программа обучения в китае",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5,
+   "prev": null
+  },
+  {
+   "key": "программы поступления в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 30
+   }
+  },
+  {
+   "key": "сколько длится учебный год в китае",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23,
+   "prev": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 22.2
+   }
+  },
+  {
+   "key": "университет в пекине для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93,
+   "prev": null
+  },
+  {
+   "key": "университеты в китае для русских",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 36.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   }
+  },
+  {
+   "key": "учеба в китае бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58,
+   "prev": null
+  },
+  {
+   "key": "учеба в китае для иностранцев",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35,
+   "prev": null
+  },
+  {
+   "key": "учеба в китае для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46,
+   "prev": null
+  },
+  {
+   "key": "учеба в пекине для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49,
+   "prev": null
+  },
+  {
+   "key": "учебный год в китае",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 10.6,
+   "prev": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 11.8
+   }
+  },
+  {
+   "key": "учебный год в китае когда начинается",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12,
+   "prev": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 17.2
+   }
+  },
+  {
+   "key": "учиться в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62,
+   "prev": null
+  },
+  {
+   "key": "циньхуа",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55,
+   "prev": null
+  },
+  {
+   "key": "цицикарский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92,
+   "prev": null
+  },
+  {
+   "key": "чанъаньский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "чем платить в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 81
+   }
+  },
+  {
+   "key": "чжэцзянский университет",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 90.5,
+   "prev": null
+  },
+  {
+   "key": "языковые курсы в китае при университетах цена",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55,
+   "prev": null
+  }
+ ],
+ "pageQueries": [
+  {
+   "page": "https://chinana.ru/",
+   "query": "бесплатное обучение в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "вузы в китае для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "вузы китая для русских",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "высшее образование в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "грант на поступление в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "институт в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "как поступить в китай из россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "как поступить в китай на бюджет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "как поступить в китайский вуз бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "как поступить в университет в китае бесплатно для россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "китай обучение",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "китайские институты для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "магистратура в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "магистратура в китае для русских бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "магистратура китай гранты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "можно ли поступить в китай на бюджет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "на кого можно поступить в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "образование в китае для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "образование в китае для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "обучение в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "обучение в китае для россиян",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 53
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "обучение в китае для русских без знания языка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "обучение в китае после 9 класса для русских бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "обучение в китае после колледжа",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "обучение студентов в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 107
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "получение высшего образования в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "помощь в поступлении в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступить в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступить в китай бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступить в китайский вуз",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступить в китайский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступить учиться в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступление в китай",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 50.5
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступление в китай без знания языка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступление в китай из россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступление в китай после 11 класса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "поступление в китайский вуз",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "программа обучения в китае",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "программы поступления в китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "университет в пекине для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 93
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "университеты в китае для русских",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 36.5
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "учеба в китае бесплатно",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "учеба в китае для иностранцев",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "учеба в китае для россиян",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "учеба в пекине для русских",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "учиться в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "циньхуа",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "page": "https://chinana.ru/",
+   "query": "чанъаньский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "chinese new year 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "rbnfqcrbq yjdsq ujl 2027",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "каникулы в китае 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "кит нг 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китай праздники 2027",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.4
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китайский календарь 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китайский новй год 2027",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китайский новый год 2027",
+   "clicks": 0,
+   "impressions": 216,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китайский новый год 2027 выходные",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китайский новый год 2027 выходные дни",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "китайский новый год 2027 сколько длится",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "когда китайский новый год 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "когда китайский новый год в 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "когда китайский новый год в 2027 году",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "page": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "query": "праздники в китае в 2027 году",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://chinana.ru/blog/chopsticks/",
+   "query": "китайцы едят палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://chinana.ru/blog/chopsticks/",
+   "query": "кто ест палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://chinana.ru/blog/chopsticks/",
+   "query": "почему азиаты едят палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://chinana.ru/blog/chopsticks/",
+   "query": "почему китайцы едят палочками",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://chinana.ru/blog/chopsticks/",
+   "query": "почему японцы едят палочками",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "page": "https://chinana.ru/library/radicals/",
+   "query": "все ключи китайского языка",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "page": "https://chinana.ru/universities/",
+   "query": "китайский язык вузы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 99
+  },
+  {
+   "page": "https://chinana.ru/universities/",
+   "query": "цицикарский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92
+  },
+  {
+   "page": "https://chinana.ru/universities/peking/",
+   "query": "пекинский университет",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 90
+  },
+  {
+   "page": "https://chinana.ru/universities/ustc/",
+   "query": "научно технический университет китая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "page": "https://chinana.ru/universities/ustc/",
+   "query": "научно-технический университет китая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 32
+  },
+  {
+   "page": "https://chinana.ru/universities/zhejiang/",
+   "query": "чжэцзянский университет",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 90.5
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "когда в китае начинается учебный год",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "когда заканчивается учебный год в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "когда начинается учебный год в китае",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 9.2
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "когда начинается учебный год в китае в университете",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "сколько длится учебный год в китае",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "учебный год в китае",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 10.6
+  },
+  {
+   "page": "https://chinana.ru/wiki/academic-year/",
+   "query": "учебный год в китае когда начинается",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://chinana.ru/wiki/cost/",
+   "query": "языковые курсы в китае при университетах цена",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "page": "https://chinana.ru/wiki/csc/",
+   "query": "csc 4",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 87
+  },
+  {
+   "page": "https://chinana.ru/wiki/csca/",
+   "query": "csca цена",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://chinana.ru/wiki/diploma-recognition/",
+   "query": "китайский диплом в россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://chinana.ru/wiki/diploma-recognition/",
+   "query": "котируется ли китайский диплом в россии",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "апостиль в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "апостиль диплома для китая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "апостиль документов китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "апостиль китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "китайский апостиль",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "легализация диплома китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://chinana.ru/wiki/documents/",
+   "query": "легализация диплома об образовании в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "page": "https://chinana.ru/wiki/payments/",
+   "query": "карта для оплаты в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "page": "https://chinana.ru/wiki/payments/",
+   "query": "чем платить в китае",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://www.chinana.ru/",
+   "query": "бесплатная учеба в китае",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://www.chinana.ru/",
+   "query": "грант китай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  }
+ ],
+ "devices": [
+  {
+   "device": "MOBILE",
+   "clicks": 4,
+   "impressions": 180,
+   "ctr": 2.22,
+   "position": 10.2
+  },
+  {
+   "device": "DESKTOP",
+   "clicks": 1,
+   "impressions": 308,
+   "ctr": 0.32,
+   "position": 21.8
+  },
+  {
+   "device": "TABLET",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10
+  }
+ ],
+ "countries": [
+  {
+   "country": "rus",
+   "clicks": 4,
+   "impressions": 309,
+   "ctr": 1.29,
+   "position": 22.1
+  },
+  {
+   "country": "tur",
+   "clicks": 1,
+   "impressions": 4,
+   "ctr": 25,
+   "position": 8.8
+  },
+  {
+   "country": "are",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25.5
+  },
+  {
+   "country": "blr",
+   "clicks": 0,
+   "impressions": 53,
+   "ctr": 0,
+   "position": 10.6
+  },
+  {
+   "country": "bra",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "country": "chl",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "country": "chn",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0,
+   "position": 6.4
+  },
+  {
+   "country": "deu",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "country": "esp",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "country": "est",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "country": "fin",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "country": "geo",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "country": "gha",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "country": "grc",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "country": "ind",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  }
+ ],
+ "searchAppearance": [],
+ "sitemaps": [
+  {
+   "path": "https://chinana.ru/sitemap.xml",
+   "lastSubmitted": "2026-11-20T12:51:43.794Z",
+   "lastDownloaded": "2026-12-15T18:47:20.662Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "188",
+     "indexed": "0"
+    }
+   ]
+  }
+ ],
+ "sitemapUrls": 208,
+ "pagesWithImpressions": 36,
+ "bySection": {
+  "/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 0,
+   "impressions": 63
+  },
+  "/programs/": {
+   "urls": 5,
+   "withImpressions": 1,
+   "clicks": 1,
+   "impressions": 4
+  },
+  "/wiki/": {
+   "urls": 30,
+   "withImpressions": 15,
+   "clicks": 1,
+   "impressions": 86
+  },
+  "/universities/": {
+   "urls": 21,
+   "withImpressions": 13,
+   "clicks": 1,
+   "impressions": 45
+  },
+  "/library/": {
+   "urls": 15,
+   "withImpressions": 1,
+   "clicks": 1,
+   "impressions": 5
+  },
+  "/news/": {
+   "urls": 110,
+   "withImpressions": 2,
+   "clicks": 1,
+   "impressions": 2
+  },
+  "/contacts/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/blog/": {
+   "urls": 25,
+   "withImpressions": 2,
+   "clicks": 0,
+   "impressions": 287
+  }
+ },
+ "coverage": {
+  "Страница отправлена и проиндексирована": 45,
+  "Обнаружена, не проиндексирована": 3,
+  "URL неизвестен Google": 12
+ },
+ "inspections": [
+  {
+   "url": "https://chinana.ru/library/radicals/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-13T18:51:33Z",
+   "googleCanonical": "https://chinana.ru/library/radicals/",
+   "userCanonical": "https://chinana.ru/library/radicals/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-11-18-wuhan-6ba707/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-19T14:20:19Z",
+   "googleCanonical": "https://chinana.ru/news/2026-11-18-wuhan-6ba707/",
+   "userCanonical": "https://chinana.ru/news/2026-11-18-wuhan-6ba707/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/programs/foundation/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-05T16:01:30Z",
+   "googleCanonical": "https://chinana.ru/programs/foundation/",
+   "userCanonical": "https://chinana.ru/programs/foundation/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/zhejiang/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-13T16:59:02Z",
+   "googleCanonical": "https://chinana.ru/universities/zhejiang/",
+   "userCanonical": "https://chinana.ru/universities/zhejiang/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/academic-year/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-03T21:08:28Z",
+   "googleCanonical": "https://chinana.ru/wiki/academic-year/",
+   "userCanonical": "https://chinana.ru/wiki/academic-year/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T16:33:20Z",
+   "googleCanonical": "https://chinana.ru/",
+   "userCanonical": "https://chinana.ru/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-13T17:36:31Z",
+   "googleCanonical": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "userCanonical": "https://chinana.ru/blog/chinese-new-year-2027/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/chopsticks/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T19:40:04Z",
+   "googleCanonical": "https://chinana.ru/blog/chopsticks/",
+   "userCanonical": "https://chinana.ru/blog/chopsticks/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-11-18-zhejiang-ffff26/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-19T14:31:27Z",
+   "googleCanonical": "https://chinana.ru/news/2026-11-18-zhejiang-ffff26/",
+   "userCanonical": "https://chinana.ru/news/2026-11-18-zhejiang-ffff26/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-16T14:14:38Z",
+   "googleCanonical": "https://chinana.ru/universities/",
+   "userCanonical": "https://chinana.ru/universities/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/blcu/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T06:58:10Z",
+   "googleCanonical": "https://chinana.ru/universities/blcu/",
+   "userCanonical": "https://chinana.ru/universities/blcu/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/bnu/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-08T14:26:45Z",
+   "googleCanonical": "https://chinana.ru/universities/bnu/",
+   "userCanonical": "https://chinana.ru/universities/bnu/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/dlut/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-02T02:13:36Z",
+   "googleCanonical": "https://chinana.ru/universities/dlut/",
+   "userCanonical": "https://chinana.ru/universities/dlut/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/jilin/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-13T12:59:43Z",
+   "googleCanonical": "https://chinana.ru/universities/jilin/",
+   "userCanonical": "https://chinana.ru/universities/jilin/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/nanjing/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-29T19:03:58Z",
+   "googleCanonical": "https://chinana.ru/universities/nanjing/",
+   "userCanonical": "https://chinana.ru/universities/nanjing/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/nankai/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T18:24:54Z",
+   "googleCanonical": "https://chinana.ru/universities/nankai/",
+   "userCanonical": "https://chinana.ru/universities/nankai/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/peking/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-03T20:06:53Z",
+   "googleCanonical": "https://chinana.ru/universities/peking/",
+   "userCanonical": "https://chinana.ru/universities/peking/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/sjtu/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-02T08:15:46Z",
+   "googleCanonical": "https://chinana.ru/universities/sjtu/",
+   "userCanonical": "https://chinana.ru/universities/sjtu/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/sysu/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-06T12:26:14Z",
+   "googleCanonical": "https://chinana.ru/universities/sysu/",
+   "userCanonical": "https://chinana.ru/universities/sysu/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/ustc/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-11T08:12:09Z",
+   "googleCanonical": "https://chinana.ru/universities/ustc/",
+   "userCanonical": "https://chinana.ru/universities/ustc/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/wuhan/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T15:18:20Z",
+   "googleCanonical": "https://chinana.ru/universities/wuhan/",
+   "userCanonical": "https://chinana.ru/universities/wuhan/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/budget/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T23:43:37Z",
+   "googleCanonical": "https://chinana.ru/wiki/budget/",
+   "userCanonical": "https://chinana.ru/wiki/budget/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/cities/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-03T18:38:28Z",
+   "googleCanonical": "https://chinana.ru/wiki/cities/",
+   "userCanonical": "https://chinana.ru/wiki/cities/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/cities/guangzhou/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-08T16:45:16Z",
+   "googleCanonical": "https://chinana.ru/wiki/cities/guangzhou/",
+   "userCanonical": "https://chinana.ru/wiki/cities/guangzhou/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/programs/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-08T19:15:20Z",
+   "googleCanonical": "https://chinana.ru/programs/",
+   "userCanonical": "https://chinana.ru/programs/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-16T17:55:37Z",
+   "googleCanonical": "https://chinana.ru/wiki/",
+   "userCanonical": "https://chinana.ru/wiki/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/tsinghua/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T19:02:34Z",
+   "googleCanonical": "https://chinana.ru/universities/tsinghua/",
+   "userCanonical": "https://chinana.ru/universities/tsinghua/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/library/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-14T20:31:00Z",
+   "googleCanonical": "https://chinana.ru/library/",
+   "userCanonical": "https://chinana.ru/library/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-11T09:02:17Z",
+   "googleCanonical": "https://chinana.ru/news/",
+   "userCanonical": "https://chinana.ru/news/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/contacts/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T09:44:57Z",
+   "googleCanonical": "https://chinana.ru/contacts/",
+   "userCanonical": "https://chinana.ru/contacts/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-14T23:38:47Z",
+   "googleCanonical": "https://chinana.ru/blog/",
+   "userCanonical": "https://chinana.ru/blog/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/programs/language-year/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-05T18:55:52Z",
+   "googleCanonical": "https://chinana.ru/programs/language-year/",
+   "userCanonical": "https://chinana.ru/programs/language-year/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/residence-permit/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-14T15:58:11Z",
+   "googleCanonical": "https://chinana.ru/wiki/residence-permit/",
+   "userCanonical": "https://chinana.ru/wiki/residence-permit/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/fudan/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-05T18:56:52Z",
+   "googleCanonical": "https://chinana.ru/universities/fudan/",
+   "userCanonical": "https://chinana.ru/universities/fudan/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/library/pinyin/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-12-17-wuhan-57cb14/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/recommendation-letters-china-masters/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/programs/bachelor/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-08T21:45:16Z",
+   "googleCanonical": "https://chinana.ru/programs/bachelor/",
+   "userCanonical": "https://chinana.ru/programs/bachelor/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/internet/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T13:08:44Z",
+   "googleCanonical": "https://chinana.ru/wiki/internet/",
+   "userCanonical": "https://chinana.ru/wiki/internet/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/hit/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-14T03:04:33Z",
+   "googleCanonical": "https://chinana.ru/universities/hit/",
+   "userCanonical": "https://chinana.ru/universities/hit/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/library/hsk-words/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-12-17-peking-5355cf/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/business-chinese-for-sourcing/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/programs/master/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-11T05:42:21Z",
+   "googleCanonical": "https://chinana.ru/programs/master/",
+   "userCanonical": "https://chinana.ru/programs/master/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/rules-for-foreigners/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-14T14:49:25Z",
+   "googleCanonical": "https://chinana.ru/wiki/rules-for-foreigners/",
+   "userCanonical": "https://chinana.ru/wiki/rules-for-foreigners/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/heilongjiang/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-06T18:30:23Z",
+   "googleCanonical": "https://chinana.ru/universities/heilongjiang/",
+   "userCanonical": "https://chinana.ru/universities/heilongjiang/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/library/hsk-words/hsk-1/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-12-17-sichuan-e766bf/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/canton-fair-supplier-checklist/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/cities/beijing/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-15T23:49:44Z",
+   "googleCanonical": "https://chinana.ru/wiki/cities/beijing/",
+   "userCanonical": "https://chinana.ru/wiki/cities/beijing/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/tongji/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-01T17:31:19Z",
+   "googleCanonical": "https://chinana.ru/universities/tongji/",
+   "userCanonical": "https://chinana.ru/universities/tongji/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/library/hsk-words/hsk-2/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-12-17-zhejiang-8f423e/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/csc-type-b-masters-application/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/cities/tianjin/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-15T01:10:38Z",
+   "googleCanonical": "https://chinana.ru/wiki/cities/tianjin/",
+   "userCanonical": "https://chinana.ru/wiki/cities/tianjin/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/universities/xiamen/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-14T06:03:01Z",
+   "googleCanonical": "https://chinana.ru/universities/xiamen/",
+   "userCanonical": "https://chinana.ru/universities/xiamen/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/library/hsk-words/hsk-3/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/news/2026-12-16-heilongjiang-a16900/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/blog/renting-apartment-in-china-foreigners/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://chinana.ru/wiki/cities/shanghai/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-15T07:05:50Z",
+   "googleCanonical": "https://chinana.ru/wiki/cities/shanghai/",
+   "userCanonical": "https://chinana.ru/wiki/cities/shanghai/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  }
+ ]
+}
