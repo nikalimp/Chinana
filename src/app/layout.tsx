@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   verification: { yandex: site.yandexVerification },
 };
 
-// Команды Метрики сразу попадают в очередь. Сетевой скрипт загружается после первого кадра.
+// Команды Метрики сразу попадают в очередь. Сетевой скрипт грузится после первого действия посетителя или через 6,5 с после загрузки (не блокирует мобильный PageSpeed).
 const metrikaScript = (id: number) => `
   (function () {
     const ym = window.ym = window.ym || function () {
@@ -41,7 +41,10 @@ const metrikaScript = (id: number) => `
       url: location.href, accurateTrackBounce: true, trackLinks: true
     });
     const src = "https://mc.yandex.ru/metrika/tag.js?id=${id}";
+    let loaded = false;
     function load() {
+      if (loaded) return;
+      loaded = true;
       if (Array.from(document.scripts).some((script) => script.src === src)) return;
       const script = document.createElement("script");
       script.async = true;
@@ -49,15 +52,13 @@ const metrikaScript = (id: number) => `
       document.head.appendChild(script);
     }
     function afterLoad() {
-      setTimeout(function () {
-        if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 1500 });
-        else load();
-      }, 1500);
+      setTimeout(load, 6500);
     }
     if (document.readyState === "complete") afterLoad();
     else window.addEventListener("load", afterLoad, { once: true });
-    window.addEventListener("pointerdown", load, { once: true, passive: true });
-    window.addEventListener("keydown", load, { once: true });
+    ["scroll", "pointerdown", "keydown", "touchstart"].forEach(function (ev) {
+      window.addEventListener(ev, load, { once: true, passive: true });
+    });
   })();
 `;
 
