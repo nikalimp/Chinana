@@ -73,6 +73,12 @@
   :focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; }
 }
 
+/* Отложенная раскладка секций ниже первого экрана (PageSpeed ≥ 90) */
+main > section:not(:first-child) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
 /* Типографика статей */
 .prose-site { font-size: 16.5px; line-height: 1.7; }
 .prose-site > * + * { margin-top: 0.85em; }
