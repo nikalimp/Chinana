@@ -12,7 +12,7 @@
     }
   },
   "adapter": "ssh-ftp",
-  "mode": "auto",
+  "mode": "pr",
   "content_dir": "content",
   "factory": "content/factory/content.config.json",
   "schedule": { "daily": "11:11", "weekly": "fri 11:11", "tz": "Asia/Bangkok", "days": "1-5" },
