@@ -35,6 +35,32 @@ export function getPost(slug: string): Post | undefined {
   return getPosts().find((p) => p.slug === slug);
 }
 
+// Перелинковка статей: соседи по списку (чтобы каждая статья получала входящие ссылки) + статьи той же рубрики.
+export function getRelatedPosts(slug: string, count = 4): Post[] {
+  const posts = getPosts();
+  const idx = posts.findIndex((p) => p.slug === slug);
+  if (idx === -1 || posts.length <= 1) return [];
+  const current = posts[idx];
+  const picked: Post[] = [];
+  const add = (p?: Post) => {
+    if (p && p.slug !== slug && !picked.some((x) => x.slug === p.slug)) picked.push(p);
+  };
+  // Соседи по кругу гарантируют минимум 2 входящие ссылки каждой статье блога
+  add(posts[(idx + 1) % posts.length]);
+  add(posts[(idx - 1 + posts.length) % posts.length]);
+  // Остальные — из той же рубрики, затем ближайшие по дате
+  if (current.rubric) {
+    for (const p of posts) {
+      if (picked.length >= count) break;
+      if (p.rubric === current.rubric) add(p);
+    }
+  }
+  for (let step = 2; picked.length < count && step < posts.length; step++) {
+    add(posts[(idx + step) % posts.length]);
+  }
+  return picked.slice(0, count);
+}
+
 export function formatDate(d: string) {
   return new Date(d).toLocaleDateString("ru-RU", { day: "numeric", month: "long", year: "numeric" });
 }

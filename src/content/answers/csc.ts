@@ -160,6 +160,8 @@ export const csc: Answer = {
     { title: "CSCA — Shanghai International Services Portal", url: "https://english.shanghai.gov.cn/en-Individuals-Education-CSCA/20260813/9565875c1c214744971b07e9236da16f.html" },
   ],
   related: [
+    { href: "/wiki/grants/", label: "Гранты кроме CSC" },
+    { href: "/wiki/study-in-english/", label: "Учёба на английском" },
     { href: "/wiki/csca/", label: "Экзамен CSCA" },
     { href: "/wiki/hsk/", label: "Экзамен HSK" },
     { href: "/programs/master/", label: "Магистратура" },

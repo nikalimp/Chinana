@@ -116,6 +116,11 @@ export const hsk: Answer = {
     { title: "HSK 3.0 mock test platform — Study in Shanghai", url: "https://edu.sh.gov.cn/study_en_hsk/20260107/5292266eca744a959c1db43237fbc185.html" },
   ],
   related: [
+    { href: "/library/hsk-words/", label: "Словарь HSK 1⁠–⁠3" },
+    { href: "/library/hsk-words/hsk-1/", label: "Слова HSK 1" },
+    { href: "/library/hsk-words/hsk-2/", label: "Слова HSK 2" },
+    { href: "/library/hsk-words/hsk-3/", label: "Слова HSK 3" },
+    { href: "/library/pinyin/", label: "Пиньинь и тоны" },
     { href: "/wiki/csca/", label: "Экзамен CSCA" },
     { href: "/wiki/csc/", label: "Грант CSC" },
     { href: "/programs/language-year/", label: "Языковой год" },
