@@ -62,6 +62,7 @@ export function LeadDialog({ programs, telegram, metrikaId }: { programs: Progra
       const j = await r.json().catch(() => ({ ok: false, error: "Сервер не ответил" }));
       if (!r.ok || !j.ok) throw new Error(j.error || "Не удалось отправить");
       setState({ status: "done", id: j.id });
+      goal("lead");
       goal("lead_sent");
     } catch (err) {
       setState({ status: "error", error: (err as Error).message });
