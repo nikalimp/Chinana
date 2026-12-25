@@ -10,6 +10,7 @@ import { movies } from "./movies";
 import { podcasts } from "./podcasts";
 import { books } from "./books";
 import { music } from "./music";
+import { apps } from "./apps";
 import type { LibPage } from "./types";
 
 export type Collection = { slug: string; href: string; title: string; zh: string; text: string; count: string };
@@ -37,6 +38,7 @@ export const libraryGroups: { id: string; title: string; accent: string; text: s
       c("movies", "Фильмы и сериалы", "影视", `${media(movies)} названия`, "От мультфильмов для HSK 2 до исторических драм. К каждому — слова по теме."),
       c("podcasts", "Подкасты", "播客", `${media(podcasts)} подкастов`, "Учебные на медленном китайском и живые передачи носителей."),
       c("music", "Песни", "音乐", `${media(music)} песен`, "Песни с чёткой дикцией и ключевыми словами по уровням."),
+      c("apps", "Приложения", "技术", `${media(apps)} приложений`, "Словари, карточки, чтение и живая среда на телефоне по уровням HSK."),
     ],
   },
 ];
