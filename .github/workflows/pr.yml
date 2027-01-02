@@ -4,13 +4,21 @@ name: PR
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
-concurrency: { group: "pr-${{ github.event.pull_request.number }}", cancel-in-progress: true }
+  workflow_dispatch:
+    inputs:
+      queue_pr:
+        description: "Номер PR из очереди"
+        required: true
+        type: string
+concurrency: { group: "pr-${{ github.event.pull_request.number || inputs.queue_pr }}", cancel-in-progress: true }
 jobs:
   pr:
     permissions: { contents: write, pull-requests: write }
     uses: nikalimp/deploy-kit/.github/workflows/pr.yml@main
     with:
       site_dir: "."
+      checked_prod_url: "https://chinana.ru"
+      check_command: "npm run check"
   prod:
     needs: pr
     if: needs.pr.outputs.merged == 'true'
@@ -19,7 +27,9 @@ jobs:
     uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
     with:
       target: prod
-      ref: main
+      ref: ${{ needs.pr.outputs.merge_sha }}
+      checked_head: ${{ needs.pr.outputs.head_sha }}
+      checked_prod_url: "https://chinana.ru"
       adapter: ssh-ftp
       site_dir: "."
       out_dir: out
