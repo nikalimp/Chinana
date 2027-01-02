@@ -1,33 +1,12 @@
-# Выкладка сайта — вызов общего сценария nikalimp/deploy-kit (стандарт «Публикация — стандарт»).
-# Порядок: SSH (rsync) → если не прошёл, FTP → если упали оба, сборка в артефакте site-build и scripts/deploy-site.sh с Mac.
-# Адрес и секреты папки продакшена задаёт publish.json → targets.prod.
-name: Deploy
+name: Очередь публикаций
 on:
-  push:
-    branches: [main]
-    paths-ignore: ["specs/**", "*.md", "content/factory/**"]
   schedule:
-    - cron: "11 4 * * 1-5"   # очередь контент-завода: Пн–Пт 11:11 по Бангкоку; статьи пишет «Администратор сайтов» в субботу
+    - cron: "11 4 * * 1-5"
   workflow_dispatch: {}
-concurrency: { group: deploy, cancel-in-progress: false }
+concurrency: { group: queue, cancel-in-progress: false }
 jobs:
-  # Очередь публикует готовые статьи, дата которых уже наступила.
   queue:
-    permissions: { contents: write }
+    permissions: { contents: write, pull-requests: write, actions: write }
     uses: nikalimp/deploy-kit/.github/workflows/queue.yml@main
     with:
       config: content/factory/content.config.json
-  prod:
-    needs: queue
-    if: github.event_name != 'schedule' || needs.queue.outputs.published == 'true'
-    permissions: { contents: write }
-    uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
-    with:
-      target: prod
-      ref: main
-      adapter: ssh-ftp
-      site_dir: "."
-      out_dir: out
-      rsync_exclude: "api/config.php"
-      server_config: "api/config.php"
-    secrets: inherit
